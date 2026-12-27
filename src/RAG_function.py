@@ -7,6 +7,11 @@ The user question is delimited by
 <question> tag
 If the answer is not found in the
 context, answer : I DO NOT KNOW
+Write explanations as normal text with
+Markdown formatting, and never wrap the
+whole answer in a code block
+Use fenced code blocks only for code and
+terminal commands, with their language
 <context>
 {context}
 </context>
