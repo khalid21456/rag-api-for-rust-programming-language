@@ -15,7 +15,7 @@ Ferris answers questions about Rust using *The Rust Programming Language* book. 
 `src/ingest.py` prepares the book for search:
 
 1. Load the PDF and split it into chunks of up to 512 tokens.
-2. Turn each chunk into a vector with OpenAI's `text-embedding-ada-002`.
+2. Turn each chunk into a vector with OpenAI's embedding model `text-embedding-ada-002`.
 3. Store the 919 chunks and their vectors in ChromaDB.
 
 ### 2. Question and answer
