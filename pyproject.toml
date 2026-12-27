@@ -1,19 +1,27 @@
 [project]
-name = "back"
+name = "src"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
     { name = "khalid21456", email = "khalidedaoudi8@gmail.com" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.12"
 dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
     "fastapi[standard]>=0.168.5",
+    "langchain>=1.7.1",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.4.2",
+    "tiktoken>=0.14.0",
 ]
 
-[project.scripts]
-back = "back:main"
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
 
-[build-system]
-requires = ["uv_build>=0.13.5,<0.14.0"]
-build-backend = "uv_build"
