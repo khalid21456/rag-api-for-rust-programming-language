@@ -2,9 +2,13 @@
 
 Ferris answers questions about Rust using *The Rust Programming Language* book. It finds the most relevant passages in the book and asks an LLM to answer from those passages only. This repository contains the backend.
 
-![Architecture of the Ferris RAG chatbot](Edit_the_provided_software_architecture_diagram_i-1798382050025.jpg)
+## Demo
+
+![Ferris chat showing a Rust code example, an answer about println! and the saved chats](image.png)
 
 ## How it works
+
+![Architecture of the Ferris RAG chatbot](Edit_the_provided_software_architecture_diagram_i-1798382050025.jpg)
 
 ### 1. Ingestion (run once)
 
