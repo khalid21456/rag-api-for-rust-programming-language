@@ -14,3 +14,6 @@ wheels/
 
 # Generated vector database
 src/chroma_db/
+
+#Lab
+src/chromadb.ipynb
